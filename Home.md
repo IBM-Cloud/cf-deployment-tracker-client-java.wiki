@@ -1,1 +1,1 @@
-* [How to build and deploy the Java client tracker library](https://github.com/IBM-Bluemix/cf-deployment-tracker-client-java/wiki/How-to-build-the-%28and-publish%29-the-Java-client-tracker-library-using-Apache-Maven)
+* [How to build and publish the Java client tracker library](https://github.com/IBM-Bluemix/cf-deployment-tracker-client-java/wiki/How-to-build-the-%28and-publish%29-the-Java-client-tracker-library-using-Apache-Maven)
