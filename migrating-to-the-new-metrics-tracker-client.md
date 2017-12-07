@@ -8,7 +8,8 @@
 
 ### Disabling deployment tracking
 Should you decide to not migrate to the new client, please disable deployment tracking:
-  * Remove the `cf-java-app-tracker-client-{version}.jar` library from your web application's `WebContent/WEB-INF/lib directory`.
+  * Remove the `cf-java-app-tracker-client-{version}.jar` library from your web application's `WebContent/WEB-INF/lib` directory
+  * Remove `package.json` from your web application's `WebContent/META-INF` directory
 ### Migration steps
 To migrate to the new tracking infrastructure:
  * Remove the `cf-java-app-tracker-client-{version}.jar` library from your web application's `WebContent/WEB-INF/lib 
